@@ -6217,14 +6217,14 @@
   },
   {
     "date": "2026-12-06",
-    "time": "",
+    "time": "14:00",
     "category": "见面会",
     "name-zh": "南京場见面会",
     "name-tw": "南京場見面會",
     "name-en": "Fanmeeting Nanjing",
-    "desc-zh": "",
-    "desc-tw": "",
-    "desc-en": "",
+    "desc-zh": "场地：颂庭酒店一楼・云境厅",
+    "desc-tw": "場地：頌庭酒店一樓・雲境廳",
+    "desc-en": "Place: Yunjing Hall, 1F, Songting Hotel",
     "link": ""
   },
   {
@@ -6237,6 +6237,18 @@
     "desc-zh": "角色：西施｜场地：苏州湾大剧院・歌剧厅",
     "desc-tw": "角色：西施｜場地：蘇州灣大劇院・歌劇廳",
     "desc-en": "Role: Xi Shi | Venue: Suzhou Bay Grand Theatre - Opera Hall",
+    "link": ""
+  },
+  {
+    "date": "2026-12-27",
+    "time": "",
+    "category": "见面会",
+    "name-zh": "苏州場见面会",
+    "name-tw": "蘇州場見面會",
+    "name-en": "Fanmeeting Suzhou",
+    "desc-zh": "",
+    "desc-tw": "",
+    "desc-en": "",
     "link": ""
   }
 ]
